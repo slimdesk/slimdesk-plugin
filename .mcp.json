@@ -1,0 +1,6 @@
+{
+  "slimdesk": {
+    "type": "http",
+    "url": "https://api.slimdesk.io/directory/mcp"
+  }
+}

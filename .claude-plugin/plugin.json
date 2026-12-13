@@ -1,0 +1,20 @@
+{
+  "name": "slimdesk",
+  "version": "1.0.0",
+  "description": "Prioritize your SlimDesk inbox, look up tickets and deals, and turn customer conversations into internal notes and support tickets.",
+  "author": {
+    "name": "SlimDesk LLC",
+    "email": "hello@slimdesk.io",
+    "url": "https://slimdesk.io"
+  },
+  "homepage": "https://slimdesk.io",
+  "license": "Proprietary",
+  "keywords": [
+    "customer-support",
+    "inbox",
+    "tickets",
+    "crm"
+  ],
+  "displayName": "SlimDesk",
+  "repository": "https://github.com/slimdesk/slimdesk-plugin"
+}
